@@ -13,6 +13,6 @@ jobs:
       - name: verify readme
         run: test -f README.md
       - name: install jax
-        run: python -m pip install jax
+        run: python -m pip install jax==0.12.1
       - name: Check TPU deps
         run: python -c "import jax"
