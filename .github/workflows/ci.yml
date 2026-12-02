@@ -1,4 +1,4 @@
-name:rfca ci
+name: rfca ci
 on:
   push:
     branches: [main]
