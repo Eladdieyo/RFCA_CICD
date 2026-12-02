@@ -11,5 +11,5 @@ jobs:
     steps: 
       - uses: actions/checkout@v4
       - name: verify readme
-        run: test -f readme.md
+        run: test -f README.MD
         
