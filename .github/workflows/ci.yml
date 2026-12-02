@@ -16,3 +16,6 @@ jobs:
         run: python -m pip install jax==0.12.1
       - name: Check TPU deps
         run: python -c "import jax"
+      - name: run jax compute test
+        run: python test_jax.py
+        
